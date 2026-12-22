@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "react-native",
+    "noEmit": true
+  },
+  "include": [
+    "App.js",
+    "index.js",
+    "components/**/*.js",
+    "services/**/*.js"
+  ],
+  "exclude": ["node_modules"]
+}
